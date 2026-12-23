@@ -34,6 +34,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bundle version in Info.plist
 - Configs from before the language setting keep using English
 
+### Security
+
+- Upgrade Pillow to 13.0.0 and certifi to 2026.11.20 to fix known vulnerabilities (#23)
+
 ## [1.0.3] - 2026-01-17
 
 ### Fixed
