@@ -16,7 +16,7 @@ dependencies = [
     "sounddevice>=0.4; sys_platform == 'darwin'",
     "numpy>=1.24",
     "pywhispercpp>=1.4",
-    "pillow>=12.1.0",
+    "pillow>=13.0.0",
     "rumps>=0.4.0; sys_platform == 'darwin'",
 ]
 
